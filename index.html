@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Home</title>
+  <link rel="stylesheet"  href="style.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Ilocos Sur</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home [Ilocos Sur]</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" style="background-image: url('images/hero.jpg');">
+    <h2>Discover the Heritage and Wonders of Ilocos Sur</h2>
+  </section>
+
+  <section class="feature">
+    <h2>Tourist Spots</h2>
+    <div class="tourist-feature">
+      <img src="assets/Vigan Heritage Village.jpg" alt=" Vigan Heritage Village"/>
+      <div>
+        <h3>Vigan Heritage Village</h3>
+        <p>Vigan is a UNESCO World Heritage Site showcasing Spanish colonial architecture. It is famous for cobblestone streets and kalesa rides. A walk through this village feels like stepping into history.</p>
+        <p>#Heritage #Vigan #CalleCrisologo #IlocosSur #Culture</p>
+      </div>
+    </div>
+
+    <div class="tourist-spot">
+      <h3>Bantay Bell Tower</h3>
+      <img src="assets/Bantay Bell Tower.jpg" alt="Bantay Bell Tower"/>
+      <p>The tower stands as a watchtower during the Spanish era. It offers a panoramic view of Ilocos Sur. It is a great place to learn history and take photos.</p>
+      <p>#BellTower #Bantay #History #Viewpoint #IlocosSur</p>
+    </div>
+
+    <div class="tourist-spot">
+      <h3> Santiago Cove</h3>
+      <img src="assets/Santiago Cove.jpg" alt="Santiago Cove"/>
+      <p>Santiago cove is a secluded cove with crystal-clear waters and powdery white sand. The cove is ideal for relaxation and water activities. Visitors can enjoy swimming and snorkeling.</p>
+      <p> #IlocosSurBeaches #SantiagoCove #SecludedCove  #WaterActivities #Relaxation</p>
+    </div>
+  </section>
+
+  <section class="products">
+    <h2>Local Products of Ilocos Sur</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="assets/Vigan Longganisa.jpg" alt="Vigan Longganisa"/>
+        <h3>Vigan Longganisa</h3>
+        <p>Savoury, garlicky, and juicy all at the same time, the Vigan longganisa suits the quintessential Ilocano palate.</p>
+        <p>₱120 / pack</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Bagnet.jpg" alt="Bagnet"/>
+        <h3>Bagnet</h3>
+        <p>Crispy pork belly delicacy.</p>
+        <p>₱250 / 500g</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Sukang Iloko.jpg" alt="Burnay Jar"/>
+        <h3>Sukang Iloko</h3>
+        <p>Sukang Iloko is a traditional vinegar from the Ilocos region made from fermented sugarcane juice.</p>
+        <p>₱140 / bottle</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Inabel Iloko.jpg" alt="Abel Iloko"/>
+        <h3>Inabel Iloko</h3>
+        <p>Traditional woven fabric.</p>
+        <p>₱500 / meter</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Ilocos Souvenirs.jpg" alt="Ilocos Souvenirs Keychain"/>
+        <h3>Ilocos Souvenirs Keychain</h3>
+        <p>The Ilocos souvenir keychain is a small, portable item that serves as a tangible reminder of a visit to the Ilocos region. </p>
+        <p>₱15 / piece</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Chicharon.jpg" alt="Chichacorn"/>
+        <h3>Chichacorn</h3>
+        <p>Crispy corn snack in various flavors.</p>
+        <p>₱40 / pack</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Dudol.webp" alt="Dudol"/>
+        <h3>Dudol </h3>
+        <p>Dudol is a sticky rice cake from Ilocos made with glutinous rice, sugar, and coconut milk.</p>
+        <p>₱300/ per tab</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Ilocos Empanada.webp" alt="Ilocos Empanada"/>
+        <h3>Ilocos Empanada</h3>
+        <p>Deep-fried rice-flour snack with filling.</p>
+        <p>₱40 / piece</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Tupig.jpg" alt="Tupig"/>
+        <h3>Tupig</h3>
+        <p>Tupig is a traditional Ilocano grilled rice cake wrapped in banana leaves.</p>
+        <p>₱10 / piece </p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Royal Bibingka.jpg" alt="Royal Bibingka"/>
+        <h3>Royal Bibingka</h3>
+        <p>Sticky rice cake topped with cheese.</p>
+        <p>₱100 / box</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Tsokolate de Iloko.jpg" alt="Tsokolate de Iloko"/>
+        <h3>Tsokolate de Iloko</h3>
+        <p>Native hot chocolate.</p>
+        <p>₱120 / set</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/Bananachips.jpg" alt="Bananachips"/>
+        <h3>Bananachips</h3>
+        <p>A banana chip (sometimes called banana crisp) is a deep-fried or dried, generally crispy slice of banana. </p>
+        <p>₱40/ pack</p>
+        <button onclick="addToCart(this)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ilocos Sur Tourism | All rights reserved</p>
+  </footer>
+
+</body>
+</html>
